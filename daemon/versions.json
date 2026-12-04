@@ -1,10 +1,10 @@
 {
-  "tailscaleVersion": "1.106.3",
+  "tailscaleVersion": "1.106.4",
   "targets": {
     "arm": {
       "goarm": "5",
-      "url": "https://pkgs.tailscale.com/stable/tailscale_1.106.3_arm.tgz",
-      "sha256": "43d086c1fd2d461bc6eae515e2adb5de0e3bc1d4d5d6a5b8cdc3b126e1aa158c",
+      "url": "https://pkgs.tailscale.com/stable/tailscale_1.106.4_arm.tgz",
+      "sha256": "6ecc5b5f00c904fb2d43c4cde328093e7fce112f3b4a844012d455dc4671550a",
       "notes": "Official static 32-bit ARM build. Runs unmodified on LG B4 (Realtek RTD2885P, 32-bit userspace, glibc 2.34). Verified 2026-10-04 on 1.102.4 (kernel TUN, tailscale0, auth, peer ping); 1.102.5 self-updated on-device 2026-10-06; 1.104.1 self-updated on-device 2026-10-08 via explicit update action, confirmed Running with same node identity."
     }
   }
